@@ -8,7 +8,6 @@ on:
       - synchronize
 
 permissions:
-  contents: read
   pull-requests: read
 
 jobs:
@@ -16,8 +15,5 @@ jobs:
     name: Semantic Title
     runs-on: ubuntu-24.04
     steps:
-      - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-
       - name: Lint Pull Request Title
-        uses: ./
+        uses: craigsloggett/lint-pull-request-title@d21a57f48558d718c8591d3c86249b70797eb350 # v1.0.0
